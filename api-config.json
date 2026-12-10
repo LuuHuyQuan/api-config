@@ -1,7 +1,9 @@
 {
   "baseUrls": [
     "https://portal.phuquygroup.vn:6535/api/phuquy/",
-    "https://portal2.phuquygroup.vn:6535/api/phuquy/"
+    "https://portal2.phuquygroup.vn:6535/api/phuquy/",
+     "http://localhost:5095/api/phuquy/"
+
   ],
   "paths": {}
 }
